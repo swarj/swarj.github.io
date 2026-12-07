@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://iamswarj.com/sitemap.xml
