@@ -64,7 +64,7 @@ cv:
       - company: ""
         position: Software Engineering Intern
         location: Plano, TX
-        start_date:
+        start_date: 2022
         end_date: 2022
         summary: Worked building data pipelines in dBT. 
         highlights:
@@ -91,7 +91,7 @@ cv:
     Interests:
       - name: Volleyball
         icon: fa-solid fa-tag
-        keywords: ""
+        keywords: "I didn't come here to roll shot"
 
       - name: Gaming
         icon: fa-solid fa-tag
@@ -105,7 +105,7 @@ cv:
       - name: CFA Level 1
         date: 2026
         issuer: CFA Institute
-        icon: fa-solid fa-location-dot
+        icon: fa-solid fa-tag
 
       - name: Actuarial Case Competition (1st)
         date: 2023
