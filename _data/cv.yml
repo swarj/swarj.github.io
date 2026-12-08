@@ -28,10 +28,10 @@ cv:
         url:
         area: Computational Finance
         studyType: Masters
-        start_date: September 2026
-        end_date: December 2027
+        start_date: 2026
+        end_date: 2027
         score: ""
-        courses: "Theory of Relativity"
+        courses:
         highlights:
 
 
@@ -73,63 +73,57 @@ cv:
 
 
     Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: Inusan Onigiri
+        position: Team Member
+        location: Dallas, TX
+        start_date: 2020
+        end_date: 2023
+        summary: Worked kinda on everything on a popup around Japanese food. It was fire.
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - I like Tuna Mayo and Salmon. A fundamentalist.
 
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
+      - company: Acharya's
+        position: Consultant
+        location: Dallas, TX
+        start_date: 2024
+        end_date: 2026
+        summary: Mostly admin stuff surrounding my brother's Gut Health business.
+        highlights:
+          - Professional Gut health bar consumer?
 
     Interests:
-      - name: Physics
+      - name: Volleyball
         icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+        keywords: ""
+
+      - name: Gaming
+        icon: fa-solid fa-tag
+        keywords: "TFT mainly, at this point in time."
+
+      - name: Blockchain
+        icon: fa-solid fa-tag
+        keywords: "It's interesting. 1% better every day. I'm learning a lot about econ tbh"
+
 
     Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
+      - name: CFA Level 1
+        date: 2026
+        issuer: CFA Institute
         icon: fa-solid fa-location-dot
 
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
+      - name: Actuarial Case Competition (1st)
+        date: 2023
+        issuer: UT Dallas
         icon: fa-solid fa-tag
 
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+      - name: USDC Depeg Event Study
+        summary: See Repo tab for the specifics. Compared price shock and recovery times across CEX and DEX for USDC Depeg post SVB collapse.
+        start_date: ""
+        end_date: ""
 
     References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
+      - name: Professor Xiaochuan Tong
         icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+        reference: x.tong@northeastern.edu
