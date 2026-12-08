@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://www.linkedin.com/in/swarj/'>LinkedIn (bleh)</a>. Find me in Boston :)
+subtitle: <a href='https://www.linkedin.com/in/swarj/'>LinkedIn (bleh)</a>.
 
 profile:
   align: right
