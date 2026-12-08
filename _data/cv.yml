@@ -15,11 +15,11 @@ cv:
       username: example
 
   address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+    street: ""
+    city: Boston
+    region: Massachusetts
+    postalCode: ""
+    countryCode: ""
 
   sections:
     Education:
@@ -48,7 +48,7 @@ cv:
     Experience:
       - company: Northeastern University
         position: Faculty supervised Research Assistant
-        location: Boston
+        location: Boston, MA
         start_date: 2026
         end_date:
         summary: Conducted academic research, working on replication data and my own endeavors.
