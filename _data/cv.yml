@@ -39,14 +39,13 @@ cv:
         location: Dallas, TX
         area: Computer Science
         studyType: Bachelors
-        start_date: Sept 2019
-        end_date: May 2023
+        start_date: 2019
+        end_date: 2023
         highlights:
           - I ran the volleyball team
 
 
     Experience:
-
       - company: Northeastern University
         position: Faculty supervised Research Assistant
         location: Boston
@@ -54,7 +53,6 @@ cv:
         end_date: 2026
         summary: Conducted academic research, working on replication data and my own endeavors.
 
-    
       - company: USAA
         position: Data Engineer
         location: Plano, TX 
@@ -70,7 +68,6 @@ cv:
         end_date: 2022
         summary: Worked building data pipelines in dBT. 
         highlights:
-
 
     Volunteer:
       - company: Inusan Onigiri
@@ -103,7 +100,6 @@ cv:
       - name: Blockchain
         icon: fa-solid fa-tag
         keywords: "It's interesting. 1% better every day. I'm learning a lot about econ tbh"
-
 
     Certificates:
       - name: CFA Level 1
