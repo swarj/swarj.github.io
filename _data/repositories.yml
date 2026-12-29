@@ -2,4 +2,5 @@
 repo_description_lines_max: 2
 
 github_repos:
+  - swarj/kalshi-nothing-ever-happens-public-code-repo
   - swarj/usdc-depeg-event-study
